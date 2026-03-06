@@ -1,0 +1,22 @@
+{
+    "schema_version": "1.0",
+    "repo_id": "co-zoo-fund-regularization",
+    "group": "foundations",
+    "category": "regularization",
+    "label": "Regularization",
+    "color_accent": "#388bfd",
+    "items": [{
+        "id": "regularization",
+        "name": "Regularization & Bias-Variance Trade-off",
+        "short_description": "Regularization stabilizes ill-posed problems by adding a penalty term. The bias-variance trade-off controls overfitting versus underfitting.",
+        "group": "foundations",
+        "category": "regularization",
+        "tags": ["regularization", "ridge", "bias-variance", "tikhonov"],
+        "year_introduced": 1943,
+        "key_paper": "Tikhonov / Hoerl-Kennard",
+        "complexity": "intermediate",
+        "color_accent": "#388bfd",
+        "use_cases": ["Ill-conditioned systems", "Noise robustness", "Prior injection"],
+        "related_items": ["least-squares", "projection"]
+    }]
+}
